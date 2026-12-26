@@ -42,7 +42,7 @@ function prompt {
 if (Get-Module PSReadLine) {
     try {
         Set-PSReadLineOption -Colors @{
-            Command   = '#FFC83D'
+            Command   = "$FriendlyEsc[1;38;2;255;200;61m"
             Keyword   = '#C586C0'
             String    = '#CE9178'
             Variable  = '#9CDCFE'
