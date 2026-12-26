@@ -42,7 +42,7 @@ function prompt {
 if (Get-Module PSReadLine) {
     try {
         Set-PSReadLineOption -Colors @{
-            Command   = '#DCDCAA'
+            Command   = '#2DD4BF'
             Keyword   = '#C586C0'
             String    = '#CE9178'
             Variable  = '#9CDCFE'

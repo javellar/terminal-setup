@@ -155,10 +155,10 @@ for _friendly_plugin in /opt/homebrew /usr/local /usr; do
   if [[ -r $_friendly_plugin ]]; then
     source "$_friendly_plugin"
     zle_highlight=(default:fg=#D4D4D4 paste:none)
-    ZSH_HIGHLIGHT_STYLES[command]='fg=#DCDCAA'
-    ZSH_HIGHLIGHT_STYLES[builtin]='fg=#DCDCAA'
-    ZSH_HIGHLIGHT_STYLES[function]='fg=#DCDCAA'
-    ZSH_HIGHLIGHT_STYLES[alias]='fg=#DCDCAA'
+    ZSH_HIGHLIGHT_STYLES[command]='fg=#2DD4BF,bold'
+    ZSH_HIGHLIGHT_STYLES[builtin]='fg=#2DD4BF,bold'
+    ZSH_HIGHLIGHT_STYLES[function]='fg=#2DD4BF,bold'
+    ZSH_HIGHLIGHT_STYLES[alias]='fg=#2DD4BF,bold'
     ZSH_HIGHLIGHT_STYLES[reserved-word]='fg=#C586C0'
     ZSH_HIGHLIGHT_STYLES[single-quoted-argument]='fg=#CE9178'
     ZSH_HIGHLIGHT_STYLES[double-quoted-argument]='fg=#CE9178'
